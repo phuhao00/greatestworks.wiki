@@ -4,4 +4,6 @@
 # state
 # mq （pulsar）
 # rdb
-# rpc
+# rpc （web 式的无状态可以很好满足，但是游戏不一样，这块需要封装）
+
+
