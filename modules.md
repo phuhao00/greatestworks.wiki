@@ -1,9 +1,9 @@
-# time
+# time （时间处理函数的封装，时间轮子）
 # tools (代码自动生成，rpc，)
-# domain
-# state
+# domain （领域分析设计，具体问题具体分析，qps,错峰，同时在线，同时玩某个功能）
+# state （节点的动态扩容，保证路由的一致性）
 # mq （pulsar）
-# rdb
+# rdb 
 # rpc （web 式的无状态可以很好满足，但是游戏不一样，这块需要封装）
 
 
