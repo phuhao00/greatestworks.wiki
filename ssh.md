@@ -1,0 +1,1 @@
+ssh-copy-id  -p 222 name@host
